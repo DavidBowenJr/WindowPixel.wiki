@@ -13,6 +13,11 @@ But at least we can do common support. for our joystick device.
 
 Played around with window Device Context just a little and some simple things like Creating a bitmap.
 Not a lot of luck on rendering the blitters at the same time probably because of The Device Context caching or maybe a subtle error.
+With Direct Sound I would refer to hand made hero. and other articles on the net.
+I have basically an older app and another that suppose to run midi.
+Don't know a lot about either. And it is a subject in its on Right.
+But at least I have some function. and it's great on one the other not so much.
+But it can be fine-tuned.
 But it can be practical at times.
 The InputClass is Borrowed there isn't much to it. other that it came with Mouse and Keyboard support.
 I have added just a little more to the class. 
@@ -31,6 +36,10 @@ DX9 had several diff lib versions 2004 ext.
 Did an experiment with the input of keyboards not much luck but was just a test.
 Todo should do some simple tests so users can ignore them if they don't have a device.
 like a joystick but that should be very simple.
+The Direct Sound module needs work. Lots to study to make them really useful.
+It is useful as it is. But we would like more dynamic on correcting the bit rates.
+Old school ds anyhow.
+
 
 
 
