@@ -23,8 +23,15 @@ This project is by no means insurmountable. It contains a few subtle runtime err
 Like what happens when a USB device becomes detached and we poll or acquire for that particular device.
 What can we do if this is so?
 And Many Many other things. Things like boolean out blocks that aren't allowed to run ext...
-For example : if we don't have a mouse we should not allow the functions to do very much.
+For example: if we don't have a mouse we should not allow the functions to do very much.
  But go on as if they were there without making modifications to the data.
+
+Added some sound from other tuts
+DX9 had several diff lib versions 2004 ext.
+Did an experiment with the input of keyboards not much luck but was just a test.
+Todo should do some simple tests so users can ignore them if they don't have a device.
+like a joystick but that should be very simple.
+
 
 
 
